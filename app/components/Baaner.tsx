@@ -45,7 +45,7 @@ export default function Baaner() {
               View My Work
             </a>
             <a
-              href="/icons/Sukhvinder-singh.pdf"
+              href="/icons/Sukhvinder_Singh_CV.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-pop inline-flex items-center rounded-xl border border-[var(--header-border)] px-5 py-3 text-sm font-semibold text-[var(--text)] hover:border-[var(--accent)] hover:text-[var(--accent)]"

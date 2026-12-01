@@ -2,6 +2,7 @@ import Baaner from "./components/Baaner";
 import Marquee from "./components/Marquee";
 import About from "./components/About";
 import Skills from "./components/Skills";
+import AiTools from "./components/AiTools";
 import Experience from "./components/Experience";
 import Projects from "./components/Projects";
 import Education from "./components/Education";
@@ -14,6 +15,7 @@ export default function Home() {
       <Marquee />
       <About />
       <Skills />
+      <AiTools />
       <Experience />
       <Projects />
       <Education />
