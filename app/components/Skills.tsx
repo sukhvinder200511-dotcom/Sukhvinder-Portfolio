@@ -10,6 +10,7 @@ const SKILLS = [
   { name: "WordPress", src: "/icons/wordpress.svg", color: "#21759B" },
   { name: "Shopify", src: "/icons/shopify.svg", color: "#95BF47" },
   { name: "SEO Optimize", src: "/icons/seo.svg", color: "#38BDF8" },
+  { name: "SEO Tool Adda", src: "/icons/seotooladda.svg", color: "#22C55E" },
   { name: "Email Template", src: "/icons/email.svg", color: "#38BDF8" },
 ] as const;
 
