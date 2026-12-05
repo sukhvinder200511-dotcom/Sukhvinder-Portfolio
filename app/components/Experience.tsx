@@ -62,8 +62,8 @@ export default function Experience() {
             Where I&apos;ve worked
           </h2>
           <p className="mt-4 max-w-xl text-sm leading-relaxed text-[var(--muted)] sm:text-base">
-            A focused frontend path — from internship to building production
-            interfaces with React, Next.js, WordPress, and Shopify.
+            2 years of focused frontend work — from internship to building
+            production interfaces with React, Next.js, WordPress, and Shopify.
           </p>
         </div>
 

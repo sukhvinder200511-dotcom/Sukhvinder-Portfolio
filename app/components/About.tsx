@@ -45,10 +45,11 @@ export default function About() {
               </h2>
 
               <p className="mt-5 text-base leading-relaxed text-[var(--muted)] sm:text-[17px]">
-                Frontend Developer in Mohali Punjab, currently at Terioat Infotech.
-                I build responsive sites with HTML, CSS, JavaScript, React.js, and
-                Next.js — converting designs into pixel-focused pages, customizing
-                WordPress with Elementor, and tailoring Shopify storefronts.
+                Frontend Developer with 2 years of experience in Mohali, Punjab,
+                currently at Terioat Infotech. I build responsive sites with HTML,
+                CSS, JavaScript, React.js, and Next.js — converting designs into
+                pixel-focused pages, customizing WordPress with Elementor, and
+                tailoring Shopify storefronts.
               </p>
 
               <p className="mt-4 text-base leading-relaxed text-[var(--muted)] sm:text-[17px]">
