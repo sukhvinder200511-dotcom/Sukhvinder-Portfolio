@@ -3,7 +3,7 @@ const JOBS = [
     title: "Frontend Developer",
     company: "Terioat Infotech Pvt Ltd",
     badge: "Current",
-    period: "Present",
+    period: "20 May, 2026 – Present",
     techs: ["React.js", "Next.js", "Tailwind", "Bootstrap", "WordPress", "Shopify"],
     points: [
       "Develop responsive and user-friendly websites and web interfaces.",
@@ -20,8 +20,8 @@ const JOBS = [
     title: "Frontend Developer",
     company: "Stellen Infotech Pvt Ltd",
     badge: "1 Year",
-    period: "1 Year",
-    techs: ["React.js", "JavaScript", "Bootstrap","Material UI", "WordPress", "HTML", "CSS","Shopify"],
+    period: "2 June, 2025 – 15 May, 2026",
+    techs: ["React.js", "JavaScript", "Bootstrap", "Material UI", "WordPress", "HTML", "CSS", "Shopify"],
     points: [
       "Developed and maintained responsive websites and frontend interfaces.",
       "Worked with HTML, CSS, JavaScript, React.js, Bootstrap, and WordPress.",
@@ -34,9 +34,9 @@ const JOBS = [
   {
     title: "Frontend Developer Intern",
     company: "DOJ App Pvt Ltd",
-    badge: "3 Months",
-    period: "3 Months",
-    techs: ["HTML", "CSS", "JavaScript," ,"React.js"],
+    badge: "6 Months",
+    period: "10 Nov, 2024 – 10 May, 2025",
+    techs: ["HTML", "CSS", "JavaScript", "React.js"],
     points: [
       "Gained practical experience in frontend web development in a professional environment.",
       "Worked with HTML, CSS, and JavaScript to build responsive web interfaces.",
