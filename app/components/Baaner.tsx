@@ -18,7 +18,7 @@ export default function Baaner() {
       <div className="relative mx-auto grid max-w-[1400px] items-center gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
         <div data-reveal className="reveal">
           <span className="inline-flex rounded-full border border-[var(--accent)] px-4 py-1 text-xs font-semibold tracking-[0.18em] text-[var(--accent)]">
-            FRONTEND DEVELOPER · 2 YEARS EXPERIENCE
+            2 YEARS EXPERIENCE
           </span>
 
           <h1 className="mt-5 text-4xl font-bold tracking-tight text-[var(--text)] sm:text-5xl lg:text-[56px] lg:leading-[1.08]">
@@ -32,9 +32,11 @@ export default function Baaner() {
           </p>
 
           <p className="mt-5 max-w-xl text-base leading-relaxed text-[var(--muted)] sm:text-lg">
-            Frontend Developer with 2 years of experience building responsive,
-            user-friendly websites and modern web interfaces — turning designs
-            into clean, performant frontends with React.js, Next.js, and modern CSS.
+            Front End Developer with 2 years of experience in building and
+            maintaining responsive websites. Skilled in WordPress, Elementor,
+            Divi Builder, Shopify, WooCommerce, React.js, and Next.js.
+            Experienced in REST API integration and on-page SEO, with a focus on
+            creating user-friendly and high-performance websites.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
