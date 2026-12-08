@@ -1,25 +1,25 @@
 const PROJECTS = [
-  {
-    title: "Throwback Kitchen Website",
-    description: "Built a responsive ecommerce dashboard interface with reusable frontend components.",
-    tech: "WordPress, Elementor, HTML, CSS, JavaScript ",
-    accent: "#38bdf8",
-    live: "https://throwbackkitchen.com/",
-  },
-  {
-    title: "Thewashbox Website",
-    description: "Created a responsive ecommerce website interface with product-focused layouts.",
-    tech: "Shopify, HTML, CSS, JavaScript",
-    accent: "#fb923c",
-    live: "https://thewashbox.com/",
-  },
-  {
-    title: "Piece Uniquela Website",
-    description: "Developed a responsive video-platform-inspired homepage and interactive UI.",
-    tech: "WordPress, Elementor, HTML, CSS, JavaScript ,WooCommerce",
-    accent: "#f87171",
-    live: "https://pieceuniquela.com/",
-  },
+{
+  title: "TracktCRM – AI-Powered CRM Website",
+  description: "Developed a responsive CRM website interface for managing leads, automating sales follow-ups, and tracking customer interactions with AI-powered features.",
+  tech: "React.js, Node.js, Supabase, Tailwind CSS, JavaScript",
+  accent: "#38bdf8",
+  live: "https://tracktcrm.com/",
+},
+{
+  title: "CozyPlace – Private Spaces Booking Website",
+  description: "Developed a responsive website for discovering and booking cozy private spaces, featuring an intuitive user interface and seamless browsing experience.",
+  tech: "React.js, Tailwind CSS, TypeScript/ Material UI",
+  accent: "#fb923c",
+  live: "https://cozyplace.com/",
+},
+{
+  title: "Precision Pulse MD – Healthcare Website",
+  description: "Developed a professional and responsive healthcare website with modern layouts, service sections, and user-friendly navigation to showcase medical services.",
+  tech: "React.js, HTML, CSS, Bootstrap, JavaScript",
+  accent: "#f87171",
+  live: "https://precisionpulsemd.com/",
+},
   {
     title: "Btrac Website",
     description: "Built responsive website pages with clean layouts and interactive elements.",

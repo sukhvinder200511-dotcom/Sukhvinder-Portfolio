@@ -50,8 +50,8 @@ export default function Header() {
 
   return (
     <>
-    <header className="header-in fixed inset-x-0 top-0 z-50 border-b border-[var(--header-border)] bg-[var(--header-bg)] backdrop-blur-xl">
-      <div className="relative z-10 mx-auto flex h-[72px] max-w-[1400px] items-center justify-between gap-4 px-4  sm:px-8 lg:px-16 ">
+    <header className="header-in fixed inset-x-0 top-0 z-50 w-full border-b border-[var(--header-border)] bg-[var(--header-bg)] backdrop-blur-xl">
+      <div className="relative z-10 flex h-[72px] w-full items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         <a
           href="#home"
           onClick={() => setActive("#home")}
